@@ -1,0 +1,201 @@
+model,episode,success,failure_reason,steps
+bc_image,1,0,cube dropped after lift,600
+bc_image,2,0,cube dropped after lift,600
+bc_image,3,1,,54
+bc_image,4,0,cube dropped after lift,600
+bc_image,5,1,,23
+bc_image,6,1,,477
+bc_image,7,0,cube dropped after lift,600
+bc_image,8,0,cube dropped after lift,600
+bc_image,9,1,,35
+bc_image,10,1,,158
+bc_image,11,1,,27
+bc_image,12,1,,78
+bc_image,13,0,cube dropped after lift,600
+bc_image,14,1,,265
+bc_image,15,0,cube dropped after lift,600
+bc_image,16,1,,79
+bc_image,17,0,cube dropped after lift,600
+bc_image,18,0,cube dropped after lift,600
+bc_image,19,1,,235
+bc_image,20,0,cube dropped after lift,600
+bc_image,21,1,,23
+bc_image,22,0,cube dropped after lift,600
+bc_image,23,1,,108
+bc_image,24,0,cube dropped after lift,600
+bc_image,25,0,cube dropped after lift,600
+bc_image,26,0,cube dropped after lift,600
+bc_image,27,0,cube dropped after lift,600
+bc_image,28,0,cube dropped after lift,600
+bc_image,29,1,,215
+bc_image,30,0,cube not lifted,600
+bc_image,31,0,cube dropped after lift,600
+bc_image,32,0,cube not lifted,600
+bc_image,33,1,,71
+bc_image,34,0,cube dropped after lift,600
+bc_image,35,0,cube dropped after lift,600
+bc_image,36,0,cube dropped after lift,600
+bc_image,37,0,cube dropped after lift,600
+bc_image,38,0,cube dropped after lift,600
+bc_image,39,0,cube dropped after lift,600
+bc_image,40,0,cube dropped after lift,600
+bc_image,41,1,,157
+bc_image,42,1,,35
+bc_image,43,0,cube dropped after lift,600
+bc_image,44,0,cube dropped after lift,600
+bc_image,45,0,cube dropped after lift,600
+bc_image,46,0,cube dropped after lift,600
+bc_image,47,1,,152
+bc_image,48,0,cube dropped after lift,600
+bc_image,49,0,cube dropped after lift,600
+bc_image,50,0,cube dropped after lift,600
+bc_proprio,1,0,cube not lifted,600
+bc_proprio,2,0,cube dropped after lift,600
+bc_proprio,3,0,cube not lifted,600
+bc_proprio,4,0,cube dropped after lift,600
+bc_proprio,5,0,cube not lifted,600
+bc_proprio,6,0,cube not lifted,600
+bc_proprio,7,0,cube dropped after lift,600
+bc_proprio,8,0,cube not lifted,600
+bc_proprio,9,0,cube not lifted,600
+bc_proprio,10,0,cube not lifted,600
+bc_proprio,11,0,cube not lifted,600
+bc_proprio,12,0,cube not lifted,600
+bc_proprio,13,0,cube not lifted,600
+bc_proprio,14,0,cube dropped after lift,600
+bc_proprio,15,0,cube not lifted,600
+bc_proprio,16,0,cube not lifted,600
+bc_proprio,17,0,cube not lifted,600
+bc_proprio,18,0,cube not lifted,600
+bc_proprio,19,0,cube not lifted,600
+bc_proprio,20,0,cube not lifted,600
+bc_proprio,21,0,cube not lifted,600
+bc_proprio,22,0,cube dropped after lift,600
+bc_proprio,23,0,cube not lifted,600
+bc_proprio,24,0,cube not lifted,600
+bc_proprio,25,0,cube not lifted,600
+bc_proprio,26,0,cube not lifted,600
+bc_proprio,27,0,cube not lifted,600
+bc_proprio,28,0,cube not lifted,600
+bc_proprio,29,0,cube not lifted,600
+bc_proprio,30,0,cube not lifted,600
+bc_proprio,31,0,cube dropped after lift,600
+bc_proprio,32,0,cube not lifted,600
+bc_proprio,33,0,cube not lifted,600
+bc_proprio,34,0,cube not lifted,600
+bc_proprio,35,0,cube dropped after lift,600
+bc_proprio,36,0,cube not lifted,600
+bc_proprio,37,0,cube not lifted,600
+bc_proprio,38,0,cube not lifted,600
+bc_proprio,39,0,cube not lifted,600
+bc_proprio,40,0,cube not lifted,600
+bc_proprio,41,0,cube dropped after lift,600
+bc_proprio,42,0,cube not lifted,600
+bc_proprio,43,0,cube not lifted,600
+bc_proprio,44,0,cube not lifted,600
+bc_proprio,45,0,cube not lifted,600
+bc_proprio,46,0,cube not lifted,600
+bc_proprio,47,0,cube not lifted,600
+bc_proprio,48,0,cube not lifted,600
+bc_proprio,49,0,cube not lifted,600
+bc_proprio,50,0,cube not lifted,600
+bc_both_mlp,1,1,,381
+bc_both_mlp,2,1,,157
+bc_both_mlp,3,1,,79
+bc_both_mlp,4,1,,203
+bc_both_mlp,5,1,,62
+bc_both_mlp,6,1,,434
+bc_both_mlp,7,1,,358
+bc_both_mlp,8,1,,230
+bc_both_mlp,9,1,,61
+bc_both_mlp,10,1,,49
+bc_both_mlp,11,0,cube dropped after lift,600
+bc_both_mlp,12,1,,83
+bc_both_mlp,13,1,,27
+bc_both_mlp,14,1,,52
+bc_both_mlp,15,1,,129
+bc_both_mlp,16,1,,116
+bc_both_mlp,17,0,cube not lifted,600
+bc_both_mlp,18,1,,85
+bc_both_mlp,19,0,cube dropped after lift,600
+bc_both_mlp,20,0,target not reached,600
+bc_both_mlp,21,1,,174
+bc_both_mlp,22,1,,79
+bc_both_mlp,23,1,,75
+bc_both_mlp,24,1,,388
+bc_both_mlp,25,0,cube not lifted,600
+bc_both_mlp,26,1,,71
+bc_both_mlp,27,1,,146
+bc_both_mlp,28,1,,94
+bc_both_mlp,29,1,,87
+bc_both_mlp,30,1,,45
+bc_both_mlp,31,1,,54
+bc_both_mlp,32,1,,75
+bc_both_mlp,33,1,,91
+bc_both_mlp,34,1,,194
+bc_both_mlp,35,1,,283
+bc_both_mlp,36,1,,338
+bc_both_mlp,37,1,,26
+bc_both_mlp,38,1,,278
+bc_both_mlp,39,1,,256
+bc_both_mlp,40,0,cube dropped after lift,600
+bc_both_mlp,41,1,,488
+bc_both_mlp,42,1,,385
+bc_both_mlp,43,1,,27
+bc_both_mlp,44,1,,110
+bc_both_mlp,45,1,,60
+bc_both_mlp,46,0,cube not lifted,600
+bc_both_mlp,47,1,,64
+bc_both_mlp,48,1,,470
+bc_both_mlp,49,0,cube dropped after lift,600
+bc_both_mlp,50,1,,67
+bc_both_identity,1,0,cube dropped after lift,600
+bc_both_identity,2,1,,29
+bc_both_identity,3,1,,140
+bc_both_identity,4,1,,275
+bc_both_identity,5,1,,22
+bc_both_identity,6,1,,271
+bc_both_identity,7,1,,137
+bc_both_identity,8,1,,108
+bc_both_identity,9,1,,260
+bc_both_identity,10,1,,124
+bc_both_identity,11,0,cube dropped after lift,600
+bc_both_identity,12,0,cube dropped after lift,600
+bc_both_identity,13,1,,68
+bc_both_identity,14,1,,26
+bc_both_identity,15,0,cube dropped after lift,600
+bc_both_identity,16,0,cube dropped after lift,600
+bc_both_identity,17,0,target not reached,600
+bc_both_identity,18,1,,193
+bc_both_identity,19,1,,29
+bc_both_identity,20,0,cube dropped after lift,600
+bc_both_identity,21,1,,122
+bc_both_identity,22,0,cube dropped after lift,600
+bc_both_identity,23,0,cube dropped after lift,600
+bc_both_identity,24,1,,226
+bc_both_identity,25,0,cube not lifted,600
+bc_both_identity,26,1,,203
+bc_both_identity,27,1,,63
+bc_both_identity,28,1,,73
+bc_both_identity,29,1,,122
+bc_both_identity,30,1,,52
+bc_both_identity,31,1,,30
+bc_both_identity,32,1,,21
+bc_both_identity,33,0,cube dropped after lift,600
+bc_both_identity,34,0,cube dropped after lift,600
+bc_both_identity,35,1,,174
+bc_both_identity,36,0,cube dropped after lift,600
+bc_both_identity,37,1,,118
+bc_both_identity,38,1,,20
+bc_both_identity,39,1,,25
+bc_both_identity,40,1,,25
+bc_both_identity,41,1,,106
+bc_both_identity,42,1,,201
+bc_both_identity,43,1,,26
+bc_both_identity,44,0,cube dropped after lift,600
+bc_both_identity,45,1,,572
+bc_both_identity,46,0,cube dropped after lift,600
+bc_both_identity,47,1,,61
+bc_both_identity,48,1,,30
+bc_both_identity,49,0,cube dropped after lift,600
+bc_both_identity,50,1,,20

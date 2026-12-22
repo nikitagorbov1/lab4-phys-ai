@@ -1,0 +1,5 @@
+model,episodes,successful,failed,success_rate,mean_steps,mean_success_steps,cube_not_lifted,cube_dropped,target_not_reached
+bc_image,50,17,33,34.0,439.84,128.94117647058823,2,31,0
+bc_proprio,50,0,50,0.0,600.0,,42,8,0
+bc_both_mlp,50,42,8,84.0,234.62,165.02380952380952,3,4,1
+bc_both_identity,50,34,16,68.0,271.44,116.82352941176471,1,14,1
